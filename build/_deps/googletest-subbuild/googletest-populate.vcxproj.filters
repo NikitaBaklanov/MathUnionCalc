@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\akkfo\OneDrive\Desktop\Дискретная математик\laba_1_CMAKE\build\_deps\googletest-subbuild\CMakeFiles\daad59a9e134e973b9842f6de432a573\googletest-populate-mkdir.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\akkfo\OneDrive\Desktop\Дискретная математик\laba_1_CMAKE\build\_deps\googletest-subbuild\CMakeFiles\daad59a9e134e973b9842f6de432a573\googletest-populate-download.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\akkfo\OneDrive\Desktop\Дискретная математик\laba_1_CMAKE\build\_deps\googletest-subbuild\CMakeFiles\daad59a9e134e973b9842f6de432a573\googletest-populate-update.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\akkfo\OneDrive\Desktop\Дискретная математик\laba_1_CMAKE\build\_deps\googletest-subbuild\CMakeFiles\daad59a9e134e973b9842f6de432a573\googletest-populate-patch.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\akkfo\OneDrive\Desktop\Дискретная математик\laba_1_CMAKE\build\_deps\googletest-subbuild\CMakeFiles\daad59a9e134e973b9842f6de432a573\googletest-populate-configure.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\akkfo\OneDrive\Desktop\Дискретная математик\laba_1_CMAKE\build\_deps\googletest-subbuild\CMakeFiles\daad59a9e134e973b9842f6de432a573\googletest-populate-build.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\akkfo\OneDrive\Desktop\Дискретная математик\laba_1_CMAKE\build\_deps\googletest-subbuild\CMakeFiles\daad59a9e134e973b9842f6de432a573\googletest-populate-install.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\akkfo\OneDrive\Desktop\Дискретная математик\laba_1_CMAKE\build\_deps\googletest-subbuild\CMakeFiles\daad59a9e134e973b9842f6de432a573\googletest-populate-test.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\akkfo\OneDrive\Desktop\Дискретная математик\laba_1_CMAKE\build\_deps\googletest-subbuild\CMakeFiles\64c7ed4ef6255e4c85bb0f9e36fdc1e3\googletest-populate-complete.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\akkfo\OneDrive\Desktop\Дискретная математик\laba_1_CMAKE\build\_deps\googletest-subbuild\CMakeFiles\38860b3279d47024c4470340da82be00\googletest-populate.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\akkfo\OneDrive\Desktop\Дискретная математик\laba_1_CMAKE\build\_deps\googletest-subbuild\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\Users\akkfo\OneDrive\Desktop\Дискретная математик\laba_1_CMAKE\build\_deps\googletest-subbuild\CMakeFiles\googletest-populate" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{D0B8998A-E9CB-30D1-B014-A1849426B956}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
